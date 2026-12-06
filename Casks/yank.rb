@@ -1,6 +1,6 @@
 cask "yank" do
-  version "0.7.76"
-  sha256 "f0a5a526b6774fed7a96754893b560f363d9d20daacd886fdf81f70da25da6bc"
+  version "0.7.80"
+  sha256 "eea9ab1f940b0285e1c3b1ddee8ff5435394795b68e9e8a84e35afcfca4e2d64"
 
   url "https://github.com/piyushpradhan/yank/releases/download/v#{version}/Yank_#{version}_aarch64.dmg",
       verified: "github.com/piyushpradhan/yank/"
